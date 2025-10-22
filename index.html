@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Virtual - Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            background-image: url('home.png'); 
+            background-size: 100%; 
+            background-position: center center; 
+            background-repeat: no-repeat; 
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background-color: #007BFF;
+            padding: 10px 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar img {
+            height: 100px;
+        }
+
+        .navbar-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 2rem;
+            padding: 5px 20px;
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #0056b3;
+            border-radius: 5px;
+        }
+
+        .quote {
+            font-size: 40px;
+            color:#0056b3;
+            font-weight: bold;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 50%;
+            box-shadow: 0 4px 15px rgba(48, 47, 47, 0.2);
+            margin: auto; /* Centers the element horizontally */
+            display: flex;
+            align-items: center; /* Centers content vertically */
+            justify-content: center; /* Centers content horizontally */
+            animation: fadeInUp 2s ease-out; /* Add the fade-in animation */
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px); /* Starts slightly below its final position */
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0); /* Ends in its final position */
+            }
+        }
+
+        footer {
+            position: fixed; /* Keeps the footer always at the bottom */
+            bottom: 0;
+            width: 100%;
+            text-align: center;
+            padding: 10px 0;
+            background-color: #007BFF;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #ffdd57;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <img src="abclogo.png" alt="ABC Hospital Logo">
+        <div class="navbar-links">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="quote">
+        Good medicine gives relief to the body, but love gives hope for life.
+    </div>
+
+    <footer>
+        &copy; 2024 ABC Virtual Hospital. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>

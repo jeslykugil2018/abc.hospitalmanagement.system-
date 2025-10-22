@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Virtual - About Us</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            background-image: url('doctorlog.png'); 
+            background-size: 135%; 
+            background-position: center center; 
+            background-repeat: no-repeat; 
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; 
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: rgba(0, 123, 255, 0.8); /* Transparent blue background */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+        .navbar img {
+            height: 100px;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #0056b3;
+            border-radius: 5px;
+        }
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            color: #007BFF;
+            margin: 60px 0 20px;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        /* Paragraph Styling */
+        .content {
+            max-width:700px;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.8); /* Transparent white background */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .content p {
+            text-align: justify;
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+
+        .content strong {
+            font-size: 1.3rem;
+            color: #007BFF;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: rgba(0, 123, 255, 0.8); /* Transparent footer background */
+            color: white;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffdd57;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar a {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .content {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <img src="abclogo.png" alt="ABC Hospital Logo">
+        <div class="navbar-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <h1>About ABC Virtual Hospital</h1>
+    <div class="content">
+        <p><strong>Who We Are</strong><br>
+        ABC Hospital is a private healthcare institution established in 1959, with a proud history of providing quality medical services. Over the decades, the hospital has grown from a small-scale establishment to a dominant player in the private medical sector. Our commitment to patient care, clinical excellence, and innovation has positioned us as a trusted name in healthcare.</p>
+        
+        <p>ABC Hospital is dedicated to offering quality, value-driven health care to all patients, regardless of their financial background. Initially starting with a modest bed capacity, the hospital has expanded its services to meet international standards and serve as a secondary healthcare center, providing cutting-edge treatments and compassionate care.</p>
+        
+        <p><strong>Our History</strong><br>
+        In its early years, ABC Hospital quickly gained recognition as a leader in the private healthcare sector. By adapting to market changes, the hospital embraced technological advancements throughout the 1980s, 1990s, and early 2000s. During this time, appointments were managed via telephone and letters, with administrative teams supporting doctors in tracking and scheduling patient follow-ups.</p>
+        
+        <p>However, as the healthcare industry underwent a digital transformation in the late 2000s, ABC Hospital faced challenges in maintaining its operational efficiency. Traditional appointment systems became outdated, causing inefficiencies and an over-reliance on paper-based workflows. Doctors struggled to follow up on appointments, and administrative costs soared as the hospital allocated significant resources to manual processes.</p>
+        
+        <p>Recognizing these challenges, ABC Hospital envisioned a solution that could streamline operations, enhance patient experience, and reduce costs. ABC Virtual was conceptualized as an innovative digital platform designed to address these issues and establish ABC Hospital as a leader in healthcare technology.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2024 ABC Virtual Hospital. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>

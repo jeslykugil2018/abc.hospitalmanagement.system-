@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Virtual - Home</title>
+    <style>
+        /* General Body Styling */
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    background-image: url('homeback.png'); 
+    background-size: 115%; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+        /* Navigation Bar Styling */
+        .navbar {
+            background-color: #007BFF;
+            padding: 10px 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar img {
+            height: 100px;
+        }
+
+        .navbar-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 2rem;
+            padding: 10px 20px;
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #0056b3;
+            border-radius: 5px;
+        }
+        /* Home Page Styling */
+        h1 {
+            text-align: center;
+            color: #007BFF;
+            margin-top: 50px;
+            flex-grow: 1; 
+        }
+
+        .buttons-container {
+            text-align: center;
+            margin-top: 30px;
+            flex-grow: 1; 
+        }
+
+        .button-wrapper {
+            display: inline-block;
+            text-align: center;
+            margin: 20px;
+        }
+
+        /* Style for each button */
+        a.button {
+            display: inline-block;
+            margin-top: 10px;
+            width: 220px;
+            padding: 15px 20px;
+            text-decoration: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        a.button:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        a.button:active {
+            transform: scale(1);
+        }
+
+        /* Round Image Styling */
+        .round-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; 
+            object-fit: cover; 
+            margin-bottom: 10px; 
+        }
+
+        /* Responsive Design Adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            a.button {
+                width: 180px;
+                padding: 12px 15px;
+            }
+
+            .navbar a {
+                font-size: 1rem;
+                padding: 8px 15px;
+            }
+
+            .navbar img {
+                height: 100px;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #007BFF;
+            color: white;
+            font-size: 0.9rem;
+            margin-top: auto; 
+        }
+
+        footer a {
+            color: #ffdd57;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <img src="abclogo.png" alt="ABC Hospital Logo">
+        <div class="navbar-links">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Home Page Content -->
+    <h1>Welcome to ABC Virtual Hospital</h1>
+    
+    <div class="buttons-container">
+        <!-- Admin Login Button with Round Image -->
+        <div class="button-wrapper">
+            <img src="admin.jpg" alt="Admin Icon" class="round-image">
+            <a href="admin_login.php" class="button">Admin Login</a>
+        </div>
+
+        <!-- Receptionist Portal Button with Round Image -->
+        <div class="button-wrapper">
+            <img src="reception.png" alt="Receptionist Icon" class="round-image">
+            <a href="receptionist_login.php" class="button">Receptionist Portal</a>
+        </div>
+
+        <!-- Patient Portal Button with Round Image -->
+        <div class="button-wrapper">
+            <img src="patient.png" alt="Patient Icon" class="round-image">
+            <a href="patient_login.php" class="button">Patient Portal</a>
+        </div>
+
+        <!-- Doctor Portal Button with Round Image -->
+        <div class="button-wrapper">
+            <img src="doctor.png" alt="Doctor Icon" class="round-image">
+            <a href="doctor_login.php" class="button">Doctor Portal</a>
+        </div>
+
+       
+    </div>
+
+    <footer>
+        &copy; 2024 ABC Virtual Hospital. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </footer>  
+
+</body>
+</html>

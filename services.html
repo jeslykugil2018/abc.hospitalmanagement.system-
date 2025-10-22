@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Virtual - Services</title>
+    <style>
+          body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    background-image: url('doctorlog.png'); 
+    background-size: 160%; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+        /* Navbar Styling */
+        .navbar {
+            background-color: #007BFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+        .navbar img {
+            height: 100px;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #0056b3;
+            border-radius: 5px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #007BFF;
+            margin-top: 50px;
+        }
+
+        /* Services Section */
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .service-item {
+            text-align: center;
+        }
+
+        .service-item img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ddd;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #555;
+            margin: 0;
+        }
+
+        /* Get in Touch Section */
+        .get-in-touch {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+    
+
+        .get-in-touch h2 {
+            margin: 0 0 10px;
+            font-size: 1.8rem;
+        }
+
+        .get-in-touch p {
+            margin: 0.5px 0;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .get-in-touch p span {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        .get-in-touch a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .get-in-touch a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #007BFF;
+            color: white;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffdd57;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <img src="abclogo.png" alt="ABC Hospital Logo">
+        <div class="navbar-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <h1>Our Services</h1>
+
+    <div class="services-container">
+        <div class="service-item">
+            <img src="laboratory.jpg" alt="Laboratory Service">
+            <p>Laboratory Service</p>
+        </div>
+        <div class="service-item">
+            <img src="emergency.jpg" alt="24 Hours Emergency Care">
+            <p>24 Hours Emergency Care</p>
+        </div>
+        <div class="service-item">
+            <img src="ent.jpg" alt="ENT Care">
+            <p>ENT Care</p>
+        </div>
+        <div class="service-item">
+            <img src="channeling.jpg" alt="Channeling Service">
+            <p>Channeling Service</p>
+        </div>
+        <div class="service-item">
+            <img src="eye.jpg" alt="Eye Care">
+            <p>Eye Care</p>
+        </div>
+        <div class="service-item">
+            <img src="lungs.jpg" alt="Lung Function Test">
+            <p>Lung Function Test</p>
+        </div>
+        <div class="service-item">
+            <img src="maternity.jpg" alt="Maternity & Gynae Clinics">
+            <p>Maternity & Gynae Clinics</p>
+        </div>
+        <div class="service-item">
+            <img src="orthopedic.jpg" alt="Orthopedic Clinic">
+            <p>Orthopedic Clinic</p>
+        </div>
+        <div class="service-item">
+            <img src="dental.jpg" alt="Dental Care">
+            <p>Dental Care</p>
+        </div>
+        <div class="service-item">
+            <img src="physio.jpg" alt="Physiotherapy & Rehabiltation">
+            <p>Physiotherapy & Rehabiltation</p>
+        </div>
+        <div class="service-item">
+            <img src="xray.jpg" alt="X-Ray">
+            <p>X-Ray</p>
+        </div>
+        <div class="service-item">
+            <img src="neuro.jpg" alt="Neurology">
+            <p>Neurology</p>
+        </div>
+        <div class="service-item">
+            <img src="end.jpg" alt="Endoscopy">
+            <p>Endoscopy</p>
+        </div>
+        
+        <div class="service-item">
+            <img src="uro.jpg" alt="Urology">
+            <p>Urology</p>
+        </div>
+        <div class="service-item">
+            <img src="ped.jpg" alt="Pediatric Care">
+            <p>Pediatric Care</p>
+        </div>
+    </div>
+
+    <div class="get-in-touch">
+        <h2>Get in Touch</h2>
+        <p><span>🏥</span> 24-Hour Walk-In Clinic and Emergency</p>
+        <p><span>📍</span> Paranthan Road, Puthukkudiyiiruppu, Mullaitivu, Sri Lanka</p>
+        <p><span>📧</span> Email: <a href="mailto:info@abcjaffna.com">info@abcjaffna.com</a></p>
+        <p><span>🌐</span> Website: <a href="http://www.abc.jaffna.com" target="_blank">www.abc.jaffna.com</a></p>
+        <p><span>📞</span> Phone: (+021) 223 45 89, 432 23 65</p> 
+    </div>
+
+    <footer>
+        &copy; 2024 ABC Virtual Hospital. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </footer>
+
+</body>
+</html>

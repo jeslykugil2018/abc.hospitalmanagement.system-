@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Virtual - Contact Us</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgba(244, 244, 249, 0.8); /* Semi-transparent background color */
+            background-image: url('doctorlog.png'); 
+            background-size: 130%; 
+            background-position: center center; 
+            background-repeat: no-repeat; 
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; 
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: rgba(0, 123, 255, 0.8); /* Transparent blue background */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+        .navbar img {
+            height: 100px;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #0056b3;
+            border-radius: 5px;
+        }
+
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            color: #007BFF;
+            margin: 30px 0;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+
+        /* Contact Form Styling */
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            width: 380px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            color: #333;
+        }
+
+        /* Label Styling */
+        .contact-form label {
+            display: block;
+            font-size: 1rem;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Input and Textarea Fields */
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #333;
+            box-sizing: border-box;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Focus Effect for Input and Textarea */
+        .contact-form input:focus, .contact-form textarea:focus {
+            border-color: rgba(255, 255, 255, 0.6); 
+            background: rgba(255, 255, 255, 0.3); 
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.5); 
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Contact Information */
+        .contact-info {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .contact-info a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-info p {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 8px 0;
+            background-color: rgba(0, 123, 255, 0.8); /* Semi-transparent footer */
+            color: white;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffdd57;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar a {
+                padding: 6px 12px;
+                font-size: 1.2rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .contact-container {
+                padding: 10px;
+            }
+
+            .contact-form {
+                padding: 20px;
+            }
+
+            .contact-info p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <img src="abclogo.png" alt="ABC Hospital Logo">
+        <div class="navbar-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <h1>Contact Us</h1>
+
+    <!-- Contact Form -->
+    <div class="contact-container">
+        <div class="contact-form">
+            <h2>Get in Touch</h2>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Information -->
+    <div class="contact-info">
+        <h2>Other Ways to Reach Us</h2>
+        <p>📍 <strong>Paranthan Road, Puthukkudiyiiruppu, Mullaitivu, Sri Lanka</strong></p>
+        <p>📧 <strong>Email:</strong> <a href="mailto:info@abcjaffna.com">info@abcjaffna.com</a></p>
+        <p>📞 <strong>Phone:</strong> (+021) 223 45 89, 432 23 65</p>
+        <p>🌐 <strong>Website:</strong> <a href="http://www.abc.jaffna.com" target="_blank">www.abc.jaffna.com</a></p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2024 ABC Virtual Hospital. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </footer>
+</body>
+</html>
